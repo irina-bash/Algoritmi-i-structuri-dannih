@@ -17,7 +17,7 @@ private:
     }
 
     int indMinChild(int i) {
-        if (i * 2  > len) {
+        if (i * 2 + 1 > len) {
             return i * 2;
         }
 
