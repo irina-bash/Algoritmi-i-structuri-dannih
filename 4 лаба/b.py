@@ -20,14 +20,14 @@ class MaxHeap:
             return i * 2
         return i * 2 + 1
         
-        def shiftDown(self, i):
+    def shiftDown(self, i):
         while i * 2 <= self.size:
             j = self.indMaxChild(i)
-            if self.heap[i] < self.heap[j]:
-                self.heap[i], self.heap[j] = self.heap[j], self.heap[i]
-                i = j
-            else:
-                break
+        if self.heap[i] < self.heap[j]:
+            self.heap[i], self.heap[j] = self.heap[j], self.heap[i]
+            i = j
+        else:
+            break
 
     def extract(self):
         if self.size == 0:
