@@ -34,8 +34,8 @@ class MaxHeap:
             return None
         removed = self.heap[1]
         self.heap[1] = self.heap[self.size]
-        self.size -= 1
         self.heap.pop()
+        self.size -= 1
         self.shiftDown(1)
         return removed
 n = int(input())
