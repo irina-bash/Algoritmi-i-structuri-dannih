@@ -18,7 +18,10 @@ class MaxHeap:
             j = self.indMaxChild(i)
             if self.heap[i] < self.heap[j]:
                 self.heap[i], self.heap[j] = self.heap[j], self.heap[i]
-            i = j
+                i = j
+            else:
+                break
+            
 
     def indMaxChild(self, i):
         if i * 2 + 1 > self.size:
